@@ -14,6 +14,6 @@
   * `util` - Modules for functionality for use in other modules
   * `startup.js` - Module for the preparation and starting of the vm server
 * `doc` - Documentation
-* `tests` - Mocha unit tests
+* `test` - Mocha unit tests
 * `config.js` - Server configuration
 * `vm-server.js` - Main server module
